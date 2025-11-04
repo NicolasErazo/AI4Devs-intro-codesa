@@ -1,11 +1,80 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reverse String</title>    
-</head>
-<body>
-<script src="script.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reverse String</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: "Inter", system-ui, sans-serif;
+        background: linear-gradient(135deg, #eef2ff, #f8fafc);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .glass {
+        backdrop-filter: blur(16px) saturate(180%);
+        -webkit-backdrop-filter: blur(16px) saturate(180%);
+        background-color: rgba(255, 255, 255, 0.75);
+        border-radius: 16px;
+        border: 1px solid rgba(209, 213, 219, 0.3);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      }
+      .fade-in {
+        animation: fadeIn 0.7s ease-in-out;
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="glass p-8 w-[400px] fade-in text-center">
+      <h1 class="text-3xl font-semibold text-gray-800 mb-6">
+        🔁 Reverse String
+      </h1>
+
+      <input
+        id="inputText"
+        type="text"
+        placeholder="Type something..."
+        class="w-full px-4 py-2 mb-4 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none bg-gray-50"
+      />
+
+      <button
+        id="btnReverse"
+        class="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-2.5 rounded-lg shadow-sm transition transform hover:scale-[1.02] active:scale-95"
+      >
+        Reverse 🔄
+      </button>
+
+      <div
+        id="output"
+        class="mt-6 bg-gray-100 text-gray-800 py-3 rounded-lg font-mono min-h-[45px] break-words shadow-inner"
+      ></div>
+
+      <button
+        id="btnCopy"
+        class="mt-4 bg-gray-700 hover:bg-gray-800 text-white py-2 px-4 rounded-lg transition transform hover:scale-[1.03] active:scale-95"
+      >
+        Copy 📋
+      </button>
+
+      <footer class="mt-6 text-sm text-gray-400">
+        Built with ❤️ for
+        <span class="font-medium text-gray-600">Nicolas Erazo</span>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
 </html>
