@@ -17,8 +17,9 @@ Incluye el código `index.html` y `script.js`.
 - "Agrega un botón para copiar el resultado al portapapeles."
 - "Aplica estilos modernos con TailwindCSS y efecto glassmorphism."
 - "Agrega animaciones suaves, colores agradables y una interfaz tipo tarjeta centrada."
+- "Agrega un footer sencillo que evidencie el nombre del autor - Nicolas Erazo."
 
-## Prompt final (el que pegues en el comentario del PR)
+## Prompt final
 Crea una versión moderna y visualmente atractiva de la página web que invierte el orden de una cadena de texto.  
 Debe incluir:
 - `index.html` y `script.js` funcionales.  
